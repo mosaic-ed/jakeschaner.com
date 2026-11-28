@@ -224,6 +224,7 @@
 
     function route() {
       var hash = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
+      document.title = 'Jake Schaner'; /* openPost() sets the post's title when one is open */
       if (hash.indexOf('thoughts/') === 0) {
         showSection('post');
         openPost(hash.slice('thoughts/'.length));
