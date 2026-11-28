@@ -1,0 +1,11 @@
+# Cloudflare Pages reads this file and adds these settings to every page it serves.
+/*
+  X-Robots-Tag: noai, noimageai
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Always fetch the latest posts list and post text (so new posts show up right away)
+/posts.json
+  Cache-Control: no-cache
+/posts/*
+  Cache-Control: no-cache

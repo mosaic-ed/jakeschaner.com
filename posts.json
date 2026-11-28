@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "finding-solitude-in-the-sierras",
+    "title": "Finding Solitude in the Sierras",
+    "date": "2026-01-15",
+    "excerpt": "Three days backpacking through wilderness taught me more about patience and presence than any meditation app ever could...",
+    "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200",
+    "draft": false
+  },
+  {
+    "slug": "chasing-golden-hour-in-the-desert",
+    "title": "Chasing Golden Hour in the Desert",
+    "date": "2026-01-08",
+    "excerpt": "The light in the desert is different. It's softer, warmer, and somehow makes everything feel both vast and intimate...",
+    "image": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=1200",
+    "draft": false
+  }
+]
