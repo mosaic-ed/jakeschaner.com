@@ -1,0 +1,8 @@
+// Tells Cloudflare how to serve this site: no code to run, just send the files as-is.
+{
+  "name": "jakeschaner",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
